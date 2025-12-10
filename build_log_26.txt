@@ -1,0 +1,1178 @@
+› Building app...
+Configuration on demand is an incubating feature.
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-module-gradle-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-module-gradle-plugin:classes UP-TO-DATE
+> Task :expo-module-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :
+[32m[ExpoRootProject][0m Using the following versions:
+  - buildTools:  [32m36.0.0[0m
+  - minSdk:      [32m24[0m
+  - compileSdk:  [32m36[0m
+  - targetSdk:   [32m36[0m
+  - ndk:         [32m27.1.12297006[0m
+  - kotlin:      [32m2.1.20[0m
+  - ksp:         [32m2.1.20-2.0.1[0m
+
+> Configure project :expo
+
+Using expo modules
+  - [32mexpo-constants[0m (18.0.11)
+  - [32mexpo-modules-core[0m (3.0.28)
+  - [33m[📦][0m [32mexpo-asset[0m (12.0.11)
+  - [33m[📦][0m [32mexpo-file-system[0m (19.0.20)
+  - [33m[📦][0m [32mexpo-font[0m (14.0.10)
+  - [33m[📦][0m [32mexpo-haptics[0m (15.0.8)
+  - [33m[📦][0m [32mexpo-image[0m (3.0.11)
+  - [33m[📦][0m [32mexpo-keep-awake[0m (15.0.8)
+  - [33m[📦][0m [32mexpo-linking[0m (8.0.10)
+  - [33m[📦][0m [32mexpo-splash-screen[0m (31.0.12)
+  - [33m[📦][0m [32mexpo-system-ui[0m (6.0.9)
+  - [33m[📦][0m [32mexpo-web-browser[0m (15.0.10)
+
+
+> Task :expo-modules-core:preBuild UP-TO-DATE
+> Task :react-native-nfc-manager:preBuild UP-TO-DATE
+> Task :react-native-nfc-manager:preDebugBuild UP-TO-DATE
+> Task :expo-modules-core:preDebugBuild UP-TO-DATE
+> Task :expo:generatePackagesList UP-TO-DATE
+> Task :expo-modules-core:writeDebugAarMetadata UP-TO-DATE
+> Task :app:generateAutolinkingNewArchitectureFiles UP-TO-DATE
+> Task :expo:preBuild UP-TO-DATE
+> Task :react-native-nfc-manager:writeDebugAarMetadata UP-TO-DATE
+> Task :expo:preDebugBuild UP-TO-DATE
+> Task :expo:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-gesture-handler:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-nfc-manager:generateDebugResValues UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :expo-modules-core:generateDebugResValues UP-TO-DATE
+> Task :react-native-screens:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :expo:generateDebugResValues UP-TO-DATE
+> Task :app:generateAutolinkingPackageList UP-TO-DATE
+> Task :expo-modules-core:generateDebugResources UP-TO-DATE
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :react-native-nfc-manager:generateDebugResources UP-TO-DATE
+> Task :expo:generateDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-safe-area-context:preBuild UP-TO-DATE
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :react-native-safe-area-context:preDebugBuild UP-TO-DATE
+> Task :react-native-screens:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-safe-area-context:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-gesture-handler:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-screens:preBuild UP-TO-DATE
+> Task :react-native-screens:preDebugBuild UP-TO-DATE
+> Task :react-native-gesture-handler:preBuild UP-TO-DATE
+> Task :expo-modules-core:packageDebugResources UP-TO-DATE
+> Task :react-native-gesture-handler:preDebugBuild UP-TO-DATE
+> Task :react-native-screens:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResValues UP-TO-DATE
+> Task :react-native-gesture-handler:writeDebugAarMetadata UP-TO-DATE
+> Task :app:generateReactNativeEntryPoint UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :expo:packageDebugResources UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :expo-modules-core:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-screens:generateDebugResValues UP-TO-DATE
+> Task :react-native-nfc-manager:packageDebugResources UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :react-native-gesture-handler:generateDebugResValues UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResources UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-nfc-manager:extractDeepLinksDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-gesture-handler:generateDebugResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :react-native-screens:generateDebugResources UP-TO-DATE
+> Task :expo-modules-core:processDebugManifest UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:packageDebugResources UP-TO-DATE
+> Task :expo:processDebugManifest UP-TO-DATE
+> Task :expo-modules-core:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-nfc-manager:processDebugManifest UP-TO-DATE
+> Task :react-native-gesture-handler:packageDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:extractDeepLinksDebug UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :expo:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-gesture-handler:extractDeepLinksDebug UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :expo-modules-core:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-nfc-manager:compileDebugLibraryResources UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :expo:parseDebugLocalResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :react-native-safe-area-context:processDebugManifest UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :react-native-nfc-manager:parseDebugLocalResources UP-TO-DATE
+> Task :expo-modules-core:generateDebugRFile UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :expo-modules-core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo:generateDebugRFile UP-TO-DATE
+> Task :react-native-gesture-handler:processDebugManifest UP-TO-DATE
+> Task :expo:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-safe-area-context:compileDebugLibraryResources UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :expo-modules-core:generateDebugBuildConfig UP-TO-DATE
+> Task :expo:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-gesture-handler:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-safe-area-context:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-nfc-manager:generateDebugRFile UP-TO-DATE
+> Task :expo:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-gesture-handler:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-nfc-manager:generateDebugBuildConfig UP-TO-DATE
+> Task :expo:mergeDebugShaders UP-TO-DATE
+> Task :expo:compileDebugShaders NO-SOURCE
+> Task :expo:generateDebugAssets UP-TO-DATE
+> Task :react-native-nfc-manager:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugRFile UP-TO-DATE
+> Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo:mergeDebugAssets UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-gesture-handler:generateDebugRFile UP-TO-DATE
+> Task :expo:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-gesture-handler:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-gesture-handler:generateDebugBuildConfig UP-TO-DATE
+> Task :expo:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :react-native-screens:packageDebugResources UP-TO-DATE
+> Task :react-native-screens:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-screens:processDebugManifest UP-TO-DATE
+> Task :react-native-screens:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-screens:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-screens:generateDebugRFile UP-TO-DATE
+> Task :react-native-screens:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-screens:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-nfc-manager:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-nfc-manager:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-nfc-manager:mergeDebugShaders UP-TO-DATE
+> Task :react-native-nfc-manager:compileDebugShaders NO-SOURCE
+> Task :react-native-nfc-manager:generateDebugAssets UP-TO-DATE
+> Task :react-native-nfc-manager:mergeDebugAssets UP-TO-DATE
+> Task :react-native-nfc-manager:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :react-native-nfc-manager:processDebugJavaRes NO-SOURCE
+> Task :react-native-nfc-manager:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :react-native-nfc-manager:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-nfc-manager:mergeDebugNativeLibs NO-SOURCE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :react-native-nfc-manager:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugKotlin UP-TO-DATE
+> Task :react-native-safe-area-context:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-safe-area-context:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-safe-area-context:mergeDebugShaders UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugShaders NO-SOURCE
+> Task :react-native-safe-area-context:generateDebugAssets UP-TO-DATE
+> Task :react-native-safe-area-context:mergeDebugAssets UP-TO-DATE
+> Task :react-native-safe-area-context:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :react-native-safe-area-context:processDebugJavaRes UP-TO-DATE
+> Task :react-native-safe-area-context:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :react-native-safe-area-context:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-safe-area-context:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-safe-area-context:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :expo-constants:createExpoConfig
+> Task :expo-constants:preBuild
+> Task :expo-constants:preDebugBuild
+> Task :expo-constants:writeDebugAarMetadata UP-TO-DATE
+> Task :expo-constants:generateDebugResValues UP-TO-DATE
+> Task :react-native-gesture-handler:compileDebugKotlin UP-TO-DATE
+> Task :react-native-gesture-handler:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-screens:compileDebugKotlin UP-TO-DATE
+> Task :react-native-screens:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-screens:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-screens:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-screens:mergeDebugShaders UP-TO-DATE
+> Task :react-native-screens:compileDebugShaders NO-SOURCE
+> Task :react-native-screens:generateDebugAssets UP-TO-DATE
+> Task :react-native-screens:mergeDebugAssets UP-TO-DATE
+> Task :react-native-screens:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :react-native-screens:processDebugJavaRes UP-TO-DATE
+> Task :react-native-screens:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :react-native-screens:configureCMakeDebug[arm64-v8a]
+> Task :expo-constants:generateDebugResources UP-TO-DATE
+> Task :expo-constants:packageDebugResources UP-TO-DATE
+> Task :expo-constants:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-gesture-handler:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-gesture-handler:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :expo-constants:processDebugManifest UP-TO-DATE
+> Task :react-native-gesture-handler:mergeDebugShaders UP-TO-DATE
+> Task :react-native-gesture-handler:compileDebugShaders NO-SOURCE
+> Task :react-native-gesture-handler:generateDebugAssets UP-TO-DATE
+> Task :expo-constants:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-gesture-handler:mergeDebugAssets UP-TO-DATE
+> Task :react-native-gesture-handler:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :expo-constants:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-gesture-handler:processDebugJavaRes UP-TO-DATE
+> Task :expo-constants:generateDebugRFile UP-TO-DATE
+> Task :expo-constants:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-constants:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-gesture-handler:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :expo-constants:javaPreCompileDebug UP-TO-DATE
+> Task :expo-constants:mergeDebugShaders UP-TO-DATE
+> Task :expo-constants:compileDebugShaders NO-SOURCE
+> Task :expo-constants:generateDebugAssets UP-TO-DATE
+> Task :expo-constants:mergeDebugAssets UP-TO-DATE
+> Task :expo-constants:mergeDebugJniLibFolders UP-TO-DATE
+> Task :expo-constants:mergeDebugNativeLibs NO-SOURCE
+> Task :expo-constants:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :react-native-gesture-handler:configureCMakeDebug[arm64-v8a]
+> Task :expo-modules-core:compileDebugKotlin UP-TO-DATE
+> Task :expo-modules-core:javaPreCompileDebug UP-TO-DATE
+> Task :expo-modules-core:compileDebugJavaWithJavac UP-TO-DATE
+> Task :expo-modules-core:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :expo-modules-core:mergeDebugShaders UP-TO-DATE
+> Task :expo-modules-core:compileDebugShaders NO-SOURCE
+> Task :expo-modules-core:generateDebugAssets UP-TO-DATE
+> Task :expo-modules-core:mergeDebugAssets UP-TO-DATE
+> Task :expo-modules-core:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :expo-modules-core:processDebugJavaRes UP-TO-DATE
+> Task :expo-modules-core:bundleLibRuntimeToDirDebug UP-TO-DATE
+
+> Task :react-native-screens:buildCMakeDebug[arm64-v8a] FAILED
+C/C++: ninja: Entering directory `C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-screens\android\.cxx\Debug\2w6p5m6u\arm64-v8a'
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::~__shared_weak_count()
+C/C++: >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>::__shared_ptr_emplace[abi:ne180000]<Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_1 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_2 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_3 const&, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>, 0>(std::__ndk1::allocator<RNScreens::RNScreensTurboModule>, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_1 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_2 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_3 const&))
+C/C++: >>> referenced by shared_ptr.h:246 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>::~__shared_ptr_emplace())
+C/C++: >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNSScreenRemovalListener, std::__ndk1::allocator<RNSScreenRemovalListener>>::__shared_ptr_emplace[abi:ne180000]<rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>)::$_0, std::__ndk1::allocator<RNSScreenRemovalListener>, 0>(std::__ndk1::allocator<RNSScreenRemovalListener>, rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>)::$_0&&))
+C/C++: >>> referenced 1 more times
+C/C++: ld.lld: error: undefined symbol: vtable for std::__ndk1::__shared_weak_count
+C/C++: >>> referenced by shared_ptr.h:169 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:169)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_weak_count::__shared_weak_count[abi:ne180000](long))
+C/C++: >>> referenced by shared_ptr.h:169 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:169)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_weak_count::__shared_weak_count[abi:ne180000](long))
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: operator delete(void*)
+C/C++: >>> referenced by shared_ptr.h:246 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>::~__shared_ptr_emplace())
+C/C++: >>> referenced by function.h:250 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(std::__ndk1::__function::__func<JNI_OnLoad::$_0, std::__ndk1::allocator<JNI_OnLoad::$_0>, void ()>::~__func())
+C/C++: >>> referenced by function.h:250 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__function::__func<Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0, std::__ndk1::allocator<Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0>, std::__ndk1::array<int, 2ul> (int)>::~__func())
+C/C++: >>> referenced 15 more times
+C/C++: ld.lld: error: undefined symbol: vtable for std::__ndk1::__shared_count
+C/C++: >>> referenced by shared_ptr.h:145 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:145)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_count::__shared_count[abi:ne180000](long))
+C/C++: >>> referenced by shared_ptr.h:145 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:145)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_count::__shared_count[abi:ne180000](long))
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_string()
+C/C++: >>> referenced by RNScreensTurboModule.cpp:30 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:30)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+C/C++: >>> referenced by RNScreensTurboModule.cpp:32 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:32)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+C/C++: >>> referenced by RNScreensTurboModule.cpp:34 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:34)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+C/C++: >>> referenced 13 more times
+C/C++: ld.lld: error: undefined symbol: operator new(unsigned long)
+C/C++: >>> referenced by Hybrid.h:226 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Hybrid.h:226)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::basic_strong_ref<facebook::jni::detail::HybridData, facebook::jni::LocalReferenceAllocator> facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::makeCxxInstance<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>&>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>&))
+C/C++: >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(void* std::__ndk1::__libcpp_operator_new[abi:ne180000]<unsigned long>(unsigned long))
+C/C++: ld.lld: error: undefined symbol: vtable for __cxxabiv1::__class_type_info
+C/C++: >>> referenced by OnLoad.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(typeinfo for std::__ndk1::__function::__base<void ()>)
+C/C++: >>> referenced by OnLoad.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(typeinfo for JNI_OnLoad::$_0)
+C/C++: >>> referenced by RNSScreenRemovalListener.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNSScreenRemovalListener.cpp.o:(typeinfo for facebook::react::MountingOverrideDelegate)
+C/C++: >>> referenced 13 more times
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: vtable for __cxxabiv1::__si_class_type_info
+C/C++: >>> referenced by OnLoad.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(typeinfo for std::__ndk1::__function::__func<JNI_OnLoad::$_0, std::__ndk1::allocator<JNI_OnLoad::$_0>, void ()>)
+C/C++: >>> referenced by RNSScreenRemovalListener.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNSScreenRemovalListener.cpp.o:(typeinfo for RNSScreenRemovalListener)
+C/C++: >>> referenced by jni-adapter.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(typeinfo for std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>)
+C/C++: >>> referenced 12 more times
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: __cxa_pure_virtual
+C/C++: >>> referenced by OnLoad.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(vtable for std::__ndk1::__function::__base<void ()>)
+C/C++: >>> referenced by OnLoad.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(vtable for std::__ndk1::__function::__base<void ()>)
+C/C++: >>> referenced by OnLoad.cpp
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(vtable for std::__ndk1::__function::__base<void ()>)
+C/C++: >>> referenced 48 more times
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::__release_weak()
+C/C++: >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNSScreenRemovalListener.cpp.o:(std::__ndk1::__shared_weak_count::__release_shared[abi:ne180000]())
+C/C++: >>> referenced by shared_ptr.h:1396 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:1396)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::weak_ptr<facebook::react::MountingOverrideDelegate const>::~weak_ptr())
+C/C++: ld.lld: error: undefined symbol: __cxa_allocate_exception
+C/C++: >>> referenced by RNScreensTurboModule.cpp:61 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:61)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::startTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced by RNScreensTurboModule.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:85)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::updateTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: >>> referenced 5 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_throw
+C/C++: >>> referenced by RNScreensTurboModule.cpp:61 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:61)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::startTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced by RNScreensTurboModule.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:85)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::updateTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: >>> referenced 5 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_free_exception
+C/C++: >>> referenced by RNScreensTurboModule.cpp:61 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:61)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::startTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced by RNScreensTurboModule.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:85)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::updateTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced by RNScreensTurboModule.cpp:96 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:96)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::finishTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced 2 more times
+C/C++: ld.lld: error: undefined symbol: std::bad_alloc::bad_alloc()
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: ld.lld: error: undefined symbol: typeinfo for std::bad_alloc
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: ld.lld: error: undefined symbol: std::bad_alloc::~bad_alloc()
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::__init(char const*, unsigned long)
+C/C++: >>> referenced by string:971 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/string:971)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000](char const*, unsigned long))
+C/C++: >>> referenced by string:954 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/string:954)
+C/C++: >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000]<0>(char const*))
+C/C++: ld.lld: error: undefined symbol: __cxa_begin_catch
+C/C++: >>> referenced by Registration-inl.h:97 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:97)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>)))
+C/C++: >>> referenced by Registration-inl.h:97 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:97)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::call(_JNIEnv*, _jobject*, facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*, void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&)))
+C/C++: >>> referenced by Registration-inl.h:130 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:130)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::MethodWrapper<void (rnscreens::NativeProxy::*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), &rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), rnscreens::NativeProxy, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::dispatch(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&))
+C/C++: >>> referenced 3 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_end_catch
+C/C++: >>> referenced by Registration-inl.h:100 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:100)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>)))
+C/C++: >>> referenced by Registration-inl.h:100 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:100)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>)))
+C/C++: >>> referenced by Registration-inl.h:100 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:100)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::call(_JNIEnv*, _jobject*, facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*, void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&)))
+C/C++: >>> referenced 5 more times
+C/C++: ld.lld: error: undefined symbol: std::current_exception()
+C/C++: >>> referenced by Registration-inl.h:131 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:131)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::MethodWrapper<void (rnscreens::NativeProxy::*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), &rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), rnscreens::NativeProxy, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::dispatch(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&))
+C/C++: >>> referenced by Registration-inl.h:131 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:131)
+C/C++: >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::MethodWrapper<void (rnscreens::NativeProxy::*)(), &rnscreens::NativeProxy::invalidateNative(), rnscreens::NativeProxy, void>::dispatch(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>))
+C/C++: ld.lld: error: too many errors emitted, stopping now (use --error-limit=0 to see all errors)
+C/C++: CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+C/C++: ninja: build stopped: subcommand failed.
+
+> Task :expo-modules-core:configureCMakeDebug[arm64-v8a]
+> Task :expo-constants:compileDebugKotlin FROM-CACHE
+
+> Task :react-native-gesture-handler:buildCMakeDebug[arm64-v8a] FAILED
+C/C++: ninja: Entering directory `C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-gesture-handler\android\.cxx\Debug\4i1o4f2d\arm64-v8a'
+C/C++: ld.lld: error: undefined symbol: operator delete(void*)
+C/C++: >>> referenced by function.h:250 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::~__func())
+C/C++: >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::destroy_deallocate())
+C/C++: >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced 1 more times
+C/C++: ld.lld: error: undefined symbol: operator new(unsigned long)
+C/C++: >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::__clone() const)
+C/C++: >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000]<0>(char const*))
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::__release_weak()
+C/C++: >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::operator()(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*&&, unsigned long&&))
+C/C++: >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced 3 more times
+C/C++: ld.lld: error: undefined symbol: __dynamic_cast
+C/C++: >>> referenced by shared_ptr.h:1236 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:1236)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: ld.lld: error: undefined symbol: __cxa_allocate_exception
+C/C++: >>> referenced by bridging.h:36 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:36)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced by bridging.h:28 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:28)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+C/C++: ld.lld: error: undefined symbol: __cxa_throw
+C/C++: >>> referenced by bridging.h:36 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:36)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced by bridging.h:28 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:28)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+C/C++: ld.lld: error: undefined symbol: __cxa_free_exception
+C/C++: >>> referenced by bridging.h:28 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:28)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced by bridging.h:36 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:36)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+C/C++: >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+C/C++: ld.lld: error: undefined symbol: typeinfo for std::length_error
+C/C++: >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+C/C++: >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+C/C++: ld.lld: error: undefined symbol: std::length_error::~length_error()
+C/C++: >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+C/C++: >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+C/C++: ld.lld: error: undefined symbol: std::logic_error::logic_error(char const*)
+C/C++: >>> referenced by stdexcept:152 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:152)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::length_error::length_error[abi:ne180000](char const*))
+C/C++: ld.lld: error: undefined symbol: vtable for std::length_error
+C/C++: >>> referenced by stdexcept:152 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:152)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::length_error::length_error[abi:ne180000](char const*))
+C/C++: >>> referenced by stdexcept:152 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:152)
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::length_error::length_error[abi:ne180000](char const*))
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: vtable for __cxxabiv1::__class_type_info
+C/C++: >>> referenced by cpp-adapter.cpp
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(typeinfo for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>)
+C/C++: >>> referenced by cpp-adapter.cpp
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(typeinfo for decorateRuntime(facebook::jsi::Runtime&)::$_0)
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: vtable for __cxxabiv1::__si_class_type_info
+C/C++: >>> referenced by cpp-adapter.cpp
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(typeinfo for std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>)
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: __gxx_personality_v0
+C/C++: >>> referenced by cpp-adapter.cpp
+C/C++: >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(DW.ref.__gxx_personality_v0)
+C/C++: CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+C/C++: ninja: build stopped: subcommand failed.
+
+> Task :app:mergeExtDexDebug FROM-CACHE
+
+> Task :expo-modules-core:buildCMakeDebug[arm64-v8a] FAILED
+C/C++: ninja: Entering directory `C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\expo-modules-core\android\.cxx\Debug\6a1n3x6d\arm64-v8a'
+C/C++: ld.lld: error: undefined symbol: operator new(unsigned long)
+C/C++: >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+C/C++: >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(expo::EventEmitter::Listeners::add(facebook::jsi::Runtime&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&, facebook::jsi::Function const&))
+C/C++: >>> referenced 316 more times
+C/C++: ld.lld: error: undefined symbol: operator delete(void*)
+C/C++: >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(expo::EventEmitter::Listeners::add(facebook::jsi::Runtime&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&, facebook::jsi::Function const&))
+C/C++: >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+C/C++: >>> referenced 994 more times
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::__release_weak()
+C/C++: >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/LazyObject.cpp.o:(expo::LazyObject::~LazyObject())
+C/C++: >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+C/C++: >>> referenced 762 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_begin_catch
+C/C++: >>> referenced by EventEmitter.cpp
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(__clang_call_terminate)
+C/C++: >>> referenced by EventEmitter.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp:85)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(expo::EventEmitter::Listeners::call(facebook::jsi::Runtime&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&, facebook::jsi::Object const&, facebook::jsi::Value const*, unsigned long))
+C/C++: >>> referenced by Registration-inl.h:97 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:97)
+C/C++: >>>               FabricComponentsRegistry.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::FabricComponentsRegistry, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::FabricComponentsRegistry, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::FabricComponentsRegistry, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>))) in archive src/fabric/libfabric.a
+C/C++: >>> referenced 184 more times
+C/C++: ld.lld: error: undefined symbol: std::terminate()
+C/C++: >>> referenced by EventEmitter.cpp
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(__clang_call_terminate)
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::~__shared_weak_count()
+C/C++: >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+C/C++: >>> referenced by shared_ptr.h:246 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(std::__ndk1::__shared_ptr_emplace<expo::common::ObjectDeallocator, std::__ndk1::allocator<expo::common::ObjectDeallocator>>::~__shared_ptr_emplace())
+C/C++: >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/ExpoModulesHostObject.cpp.o:(expo::ExpoModulesHostObject::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+C/C++: >>> referenced 149 more times
+C/C++: ld.lld: error: undefined symbol: VTT for std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>
+C/C++: >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by istream:201 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/istream:201)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+C/C++: >>> referenced 3 more times
+C/C++: ld.lld: error: undefined symbol: vtable for std::__ndk1::basic_stringbuf<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>
+C/C++: >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by sstream:325 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:325)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+C/C++: >>> referenced 3 more times
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_streambuf<char, std::__ndk1::char_traits<char>>::~basic_streambuf()
+C/C++: >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_stringstream())
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_iostream<char, std::__ndk1::char_traits<char>>::~basic_iostream()
+C/C++: >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+C/C++: >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_stringstream())
+C/C++: ld.lld: error: undefined symbol: std::__ndk1::basic_ios<char, std::__ndk1::char_traits<char>>::~basic_ios()
+C/C++: >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+C/C++: >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+C/C++: >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_stringstream())
+C/C++: ld.lld: error: undefined symbol: vtable for std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>
+C/C++: >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+C/C++: >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+C/C++: >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+C/C++: ld.lld: error: undefined symbol: __cxa_guard_acquire
+C/C++: >>> referenced by JNIDeallocator.cpp:10 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIDeallocator.cpp:10)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIDeallocator.cpp.o:(expo::JNIDeallocator::addReference(facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<expo::Destructible, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>))
+C/C++: >>> referenced by JNIFunctionBody.cpp:21 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIFunctionBody.cpp:21)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIFunctionBody.cpp.o:(expo::JNINoArgsFunctionBody::invoke(_jobject*))
+C/C++: >>> referenced by CoreClasses-inl.h:147 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:147)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+C/C++: >>> referenced 165 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_guard_release
+C/C++: >>> referenced by JNIFunctionBody.cpp:21 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIFunctionBody.cpp:21)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIFunctionBody.cpp.o:(expo::JNINoArgsFunctionBody::invoke(_jobject*))
+C/C++: >>> referenced by JNIDeallocator.cpp:10 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIDeallocator.cpp:10)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIDeallocator.cpp.o:(expo::JNIDeallocator::addReference(facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<expo::Destructible, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>))
+C/C++: >>> referenced by CoreClasses-inl.h:147 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:147)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+C/C++: >>> referenced 165 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_guard_abort
+C/C++: >>> referenced by CoreClasses-inl.h:148 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:148)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+C/C++: >>> referenced by CoreClasses-inl.h:147 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:147)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+C/C++: >>> referenced by JNIFunctionBody.cpp:21 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIFunctionBody.cpp:21)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIFunctionBody.cpp.o:(expo::JNINoArgsFunctionBody::invoke(_jobject*))
+C/C++: >>> referenced 151 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_allocate_exception
+C/C++: >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JSIContext.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::basic_strong_ref<facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t, facebook::jni::GlobalReferenceAllocator>>::type facebook::jni::make_global<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: >>> referenced by ExpoModulesHostObject.cpp:69 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/ExpoModulesHostObject.cpp:69)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/ExpoModulesHostObject.cpp.o:(expo::ExpoModulesHostObject::set(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&, facebook::jsi::Value const&))
+C/C++: >>> referenced 64 more times
+C/C++: ld.lld: error: undefined symbol: std::runtime_error::runtime_error(char const*)
+C/C++: >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+C/C++: >>> referenced by Exceptions.cpp:111 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/Exceptions.cpp:111)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(expo::throwPendingJniExceptionAsCppException())
+C/C++: >>> referenced by JSIContext.cpp:149 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JSIContext.cpp:149)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JSIContext.cpp.o:(expo::JSIContext::callGetJavaScriptModuleObjectMethod(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&) const)
+C/C++: >>> referenced 24 more times
+C/C++: ld.lld: error: undefined symbol: typeinfo for std::runtime_error
+C/C++: >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+C/C++: >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+C/C++: >>> referenced by Exceptions.cpp:111 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/Exceptions.cpp:111)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(expo::throwPendingJniExceptionAsCppException())
+C/C++: >>> referenced 52 more times
+C/C++: ld.lld: error: undefined symbol: std::runtime_error::~runtime_error()
+C/C++: >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+C/C++: >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+C/C++: >>> referenced by Exceptions.cpp:111 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/Exceptions.cpp:111)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(expo::throwPendingJniExceptionAsCppException())
+C/C++: >>> referenced 51 more times
+C/C++: ld.lld: error: undefined symbol: __cxa_throw
+C/C++: >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+C/C++: >>> referenced by ExpoModulesHostObject.cpp:69 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/ExpoModulesHostObject.cpp:69)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/ExpoModulesHostObject.cpp.o:(expo::ExpoModulesHostObject::set(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&, facebook::jsi::Value const&))
+C/C++: >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+C/C++: >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JSIContext.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::basic_strong_ref<facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t, facebook::jni::GlobalReferenceAllocator>>::type facebook::jni::make_global<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+C/C++: >>> referenced 64 more times
+C/C++: ld.lld: error: too many errors emitted, stopping now (use --error-limit=0 to see all errors)
+C/C++: CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+C/C++: ninja: build stopped: subcommand failed.
+
+[Incubating] Problems report is available at: file:///C:/Users/Loy%20Qun%20Jie/Desktop/Code/eeshan/android/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 3 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':react-native-screens:buildCMakeDebug[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-screens\android\.cxx\Debug\2w6p5m6u\arm64-v8a'
+  [1/1] Linking CXX shared library ..\..\..\..\build\intermediates\cxx\Debug\2w6p5m6u\obj\arm64-v8a\librnscreens.so
+  FAILED: ../../../../build/intermediates/cxx/Debug/2w6p5m6u/obj/arm64-v8a/librnscreens.so 
+  cmd.exe /C "cd . && C:\Users\LOYQUN~1\AppData\Local\Android\Sdk\ndk\271~1.122\TOOLCH~1\llvm\prebuilt\WINDOW~1\bin\CLANG_~1.EXE --target=aarch64-none-linux-android24 --sysroot="C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot" -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D__BIONIC_NO_PAGE_SIZE_MACRO -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -Wl,-z,max-page-size=16384 -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments -shared -Wl,-soname,librnscreens.so -o ..\..\..\..\build\intermediates\cxx\Debug\2w6p5m6u\obj\arm64-v8a\librnscreens.so CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNSScreenRemovalListener.cpp.o CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"  -landroid  -latomic -lm && cd ."
+  ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::~__shared_weak_count()
+  >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>::__shared_ptr_emplace[abi:ne180000]<Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_1 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_2 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_3 const&, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>, 0>(std::__ndk1::allocator<RNScreens::RNScreensTurboModule>, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_1 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_2 const&, Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_3 const&))
+  >>> referenced by shared_ptr.h:246 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>::~__shared_ptr_emplace())
+  >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNSScreenRemovalListener, std::__ndk1::allocator<RNSScreenRemovalListener>>::__shared_ptr_emplace[abi:ne180000]<rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>)::$_0, std::__ndk1::allocator<RNSScreenRemovalListener>, 0>(std::__ndk1::allocator<RNSScreenRemovalListener>, rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>)::$_0&&))
+  >>> referenced 1 more times
+  
+  ld.lld: error: undefined symbol: vtable for std::__ndk1::__shared_weak_count
+  >>> referenced by shared_ptr.h:169 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:169)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_weak_count::__shared_weak_count[abi:ne180000](long))
+  >>> referenced by shared_ptr.h:169 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:169)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_weak_count::__shared_weak_count[abi:ne180000](long))
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: operator delete(void*)
+  >>> referenced by shared_ptr.h:246 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>::~__shared_ptr_emplace())
+  >>> referenced by function.h:250 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(std::__ndk1::__function::__func<JNI_OnLoad::$_0, std::__ndk1::allocator<JNI_OnLoad::$_0>, void ()>::~__func())
+  >>> referenced by function.h:250 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__function::__func<Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0, std::__ndk1::allocator<Java_com_swmansion_rnscreens_ScreensModule_nativeInstall::$_0>, std::__ndk1::array<int, 2ul> (int)>::~__func())
+  >>> referenced 15 more times
+  
+  ld.lld: error: undefined symbol: vtable for std::__ndk1::__shared_count
+  >>> referenced by shared_ptr.h:145 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:145)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_count::__shared_count[abi:ne180000](long))
+  >>> referenced by shared_ptr.h:145 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:145)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(std::__ndk1::__shared_count::__shared_count[abi:ne180000](long))
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_string()
+  >>> referenced by RNScreensTurboModule.cpp:30 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:30)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+  >>> referenced by RNScreensTurboModule.cpp:32 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:32)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+  >>> referenced by RNScreensTurboModule.cpp:34 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:34)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+  >>> referenced 13 more times
+  
+  ld.lld: error: undefined symbol: operator new(unsigned long)
+  >>> referenced by Hybrid.h:226 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Hybrid.h:226)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::basic_strong_ref<facebook::jni::detail::HybridData, facebook::jni::LocalReferenceAllocator> facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::makeCxxInstance<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>&>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>&))
+  >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(void* std::__ndk1::__libcpp_operator_new[abi:ne180000]<unsigned long>(unsigned long))
+  
+  ld.lld: error: undefined symbol: vtable for __cxxabiv1::__class_type_info
+  >>> referenced by OnLoad.cpp
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(typeinfo for std::__ndk1::__function::__base<void ()>)
+  >>> referenced by OnLoad.cpp
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(typeinfo for JNI_OnLoad::$_0)
+  >>> referenced by RNSScreenRemovalListener.cpp
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNSScreenRemovalListener.cpp.o:(typeinfo for facebook::react::MountingOverrideDelegate)
+  >>> referenced 13 more times
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: vtable for __cxxabiv1::__si_class_type_info
+  >>> referenced by OnLoad.cpp
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(typeinfo for std::__ndk1::__function::__func<JNI_OnLoad::$_0, std::__ndk1::allocator<JNI_OnLoad::$_0>, void ()>)
+  >>> referenced by RNSScreenRemovalListener.cpp
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNSScreenRemovalListener.cpp.o:(typeinfo for RNSScreenRemovalListener)
+  >>> referenced by jni-adapter.cpp
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/jni-adapter.cpp.o:(typeinfo for std::__ndk1::__shared_ptr_emplace<RNScreens::RNScreensTurboModule, std::__ndk1::allocator<RNScreens::RNScreensTurboModule>>)
+  >>> referenced 12 more times
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: __cxa_pure_virtual
+  >>> referenced by OnLoad.cpp
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(vtable for std::__ndk1::__function::__base<void ()>)
+  >>> referenced by OnLoad.cpp
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(vtable for std::__ndk1::__function::__base<void ()>)
+  >>> referenced by OnLoad.cpp
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/OnLoad.cpp.o:(vtable for std::__ndk1::__function::__base<void ()>)
+  >>> referenced 48 more times
+  
+  ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::__release_weak()
+  >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNSScreenRemovalListener.cpp.o:(std::__ndk1::__shared_weak_count::__release_shared[abi:ne180000]())
+  >>> referenced by shared_ptr.h:1396 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:1396)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::weak_ptr<facebook::react::MountingOverrideDelegate const>::~weak_ptr())
+  
+  ld.lld: error: undefined symbol: __cxa_allocate_exception
+  >>> referenced by RNScreensTurboModule.cpp:61 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:61)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::startTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced by RNScreensTurboModule.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:85)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::updateTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  >>> referenced 5 more times
+  
+  ld.lld: error: undefined symbol: __cxa_throw
+  >>> referenced by RNScreensTurboModule.cpp:61 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:61)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::startTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced by RNScreensTurboModule.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:85)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::updateTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  >>> referenced 5 more times
+  
+  ld.lld: error: undefined symbol: __cxa_free_exception
+  >>> referenced by RNScreensTurboModule.cpp:61 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:61)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::startTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced by RNScreensTurboModule.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:85)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::updateTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced by RNScreensTurboModule.cpp:96 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp:96)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(RNScreens::RNScreensTurboModule::finishTransition(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced 2 more times
+  
+  ld.lld: error: undefined symbol: std::bad_alloc::bad_alloc()
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  
+  ld.lld: error: undefined symbol: typeinfo for std::bad_alloc
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  
+  ld.lld: error: undefined symbol: std::bad_alloc::~bad_alloc()
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t>::type facebook::jni::detail::make_ref<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::GlobalReferenceAllocator>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  
+  ld.lld: error: undefined symbol: std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::__init(char const*, unsigned long)
+  >>> referenced by string:971 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/string:971)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000](char const*, unsigned long))
+  >>> referenced by string:954 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/string:954)
+  >>>               CMakeFiles/rnscreens.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/react-native-screens/cpp/RNScreensTurboModule.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000]<0>(char const*))
+  
+  ld.lld: error: undefined symbol: __cxa_begin_catch
+  >>> referenced by Registration-inl.h:97 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:97)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>)))
+  >>> referenced by Registration-inl.h:97 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:97)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::call(_JNIEnv*, _jobject*, facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*, void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&)))
+  >>> referenced by Registration-inl.h:130 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:130)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::MethodWrapper<void (rnscreens::NativeProxy::*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), &rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), rnscreens::NativeProxy, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::dispatch(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&))
+  >>> referenced 3 more times
+  
+  ld.lld: error: undefined symbol: __cxa_end_catch
+  >>> referenced by Registration-inl.h:100 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:100)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>)))
+  >>> referenced by Registration-inl.h:100 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:100)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>)))
+  >>> referenced by Registration-inl.h:100 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:100)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::FunctionWrapper<void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::call(_JNIEnv*, _jobject*, facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*, void (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&)))
+  >>> referenced 5 more times
+  
+  ld.lld: error: undefined symbol: std::current_exception()
+  >>> referenced by Registration-inl.h:131 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:131)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::MethodWrapper<void (rnscreens::NativeProxy::*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), &rnscreens::NativeProxy::nativeAddMutationsListener(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>), rnscreens::NativeProxy, void, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>>::dispatch(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>, facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::react::JFabricUIManager, facebook::jni::JObject, void>::_javaobject*>&&))
+  >>> referenced by Registration-inl.h:131 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:131)
+  >>>               CMakeFiles/rnscreens.dir/src/main/cpp/NativeProxy.cpp.o:(facebook::jni::detail::MethodWrapper<void (rnscreens::NativeProxy::*)(), &rnscreens::NativeProxy::invalidateNative(), rnscreens::NativeProxy, void>::dispatch(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<rnscreens::NativeProxy, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>))
+  
+  ld.lld: error: too many errors emitted, stopping now (use --error-limit=0 to see all errors)
+  CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+  ninja: build stopped: subcommand failed.
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\Loy Qun Jie\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\Users\\Loy Qun Jie\\Desktop\\Code\\eeshan\\node_modules\\react-native-screens\\android\\.cxx\\Debug\\2w6p5m6u\\arm64-v8a" ^
+        rnscreens
+    from C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-screens\android
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':react-native-gesture-handler:buildCMakeDebug[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-gesture-handler\android\.cxx\Debug\4i1o4f2d\arm64-v8a'
+  [1/1] Linking CXX shared library "C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-gesture-handler\android\build\intermediates\cxx\Debug\4i1o4f2d\obj\arm64-v8a\libgesturehandler.so"
+  FAILED: C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native-gesture-handler/android/build/intermediates/cxx/Debug/4i1o4f2d/obj/arm64-v8a/libgesturehandler.so 
+  cmd.exe /C "cd . && C:\Users\LOYQUN~1\AppData\Local\Android\Sdk\ndk\271~1.122\TOOLCH~1\llvm\prebuilt\WINDOW~1\bin\CLANG_~1.EXE --target=aarch64-none-linux-android24 --sysroot="C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot" -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D__BIONIC_NO_PAGE_SIZE_MACRO -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -frtti -fexceptions -Wall -Werror -std=c++20 -DANDROID -DREACT_NATIVE_MINOR_VERSION=81 -fno-limit-debug-info  -Wl,-z,max-page-size=16384 -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments -shared -Wl,-soname,libgesturehandler.so -o "C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-gesture-handler\android\build\intermediates\cxx\Debug\4i1o4f2d\obj\arm64-v8a\libgesturehandler.so" CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"  -latomic -lm && cd ."
+  ld.lld: error: undefined symbol: operator delete(void*)
+  >>> referenced by function.h:250 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__functional/function.h:250)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::~__func())
+  >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::destroy_deallocate())
+  >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced 1 more times
+  
+  ld.lld: error: undefined symbol: operator new(unsigned long)
+  >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::__clone() const)
+  >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_string[abi:ne180000]<0>(char const*))
+  
+  ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::__release_weak()
+  >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>::operator()(facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*&&, unsigned long&&))
+  >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced 3 more times
+  
+  ld.lld: error: undefined symbol: __dynamic_cast
+  >>> referenced by shared_ptr.h:1236 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:1236)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  
+  ld.lld: error: undefined symbol: __cxa_allocate_exception
+  >>> referenced by bridging.h:36 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:36)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced by bridging.h:28 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:28)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+  
+  ld.lld: error: undefined symbol: __cxa_throw
+  >>> referenced by bridging.h:36 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:36)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced by bridging.h:28 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:28)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+  
+  ld.lld: error: undefined symbol: __cxa_free_exception
+  >>> referenced by bridging.h:28 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:28)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced by bridging.h:36 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/react-native/ReactCommon/react/renderer/bridging/bridging.h:36)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(facebook::react::Bridging<std::__ndk1::shared_ptr<facebook::react::ShadowNode const>, void>::fromJs(facebook::jsi::Runtime&, facebook::jsi::Value const&))
+  >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+  
+  ld.lld: error: undefined symbol: typeinfo for std::length_error
+  >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+  >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+  
+  ld.lld: error: undefined symbol: std::length_error::~length_error()
+  >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+  >>> referenced by stdexcept:241 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:241)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::__ndk1::__throw_length_error[abi:ne180000](char const*))
+  
+  ld.lld: error: undefined symbol: std::logic_error::logic_error(char const*)
+  >>> referenced by stdexcept:152 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:152)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::length_error::length_error[abi:ne180000](char const*))
+  
+  ld.lld: error: undefined symbol: vtable for std::length_error
+  >>> referenced by stdexcept:152 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:152)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::length_error::length_error[abi:ne180000](char const*))
+  >>> referenced by stdexcept:152 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/stdexcept:152)
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(std::length_error::length_error[abi:ne180000](char const*))
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: vtable for __cxxabiv1::__class_type_info
+  >>> referenced by cpp-adapter.cpp
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(typeinfo for std::__ndk1::__function::__base<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>)
+  >>> referenced by cpp-adapter.cpp
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(typeinfo for decorateRuntime(facebook::jsi::Runtime&)::$_0)
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: vtable for __cxxabiv1::__si_class_type_info
+  >>> referenced by cpp-adapter.cpp
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(typeinfo for std::__ndk1::__function::__func<decorateRuntime(facebook::jsi::Runtime&)::$_0, std::__ndk1::allocator<decorateRuntime(facebook::jsi::Runtime&)::$_0>, facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>)
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: __gxx_personality_v0
+  >>> referenced by cpp-adapter.cpp
+  >>>               CMakeFiles/gesturehandler.dir/cpp-adapter.cpp.o:(DW.ref.__gxx_personality_v0)
+  CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+  ninja: build stopped: subcommand failed.
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\Loy Qun Jie\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\Users\\Loy Qun Jie\\Desktop\\Code\\eeshan\\node_modules\\react-native-gesture-handler\\android\\.cxx\\Debug\\4i1o4f2d\\arm64-v8a" ^
+        gesturehandler
+    from C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\react-native-gesture-handler\android
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+3: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':expo-modules-core:buildCMakeDebug[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\expo-modules-core\android\.cxx\Debug\6a1n3x6d\arm64-v8a'
+  [1/1] Linking CXX shared library ..\..\..\..\build\intermediates\cxx\Debug\6a1n3x6d\obj\arm64-v8a\libexpo-modules-core.so
+  FAILED: ../../../../build/intermediates/cxx/Debug/6a1n3x6d/obj/arm64-v8a/libexpo-modules-core.so 
+  cmd.exe /C "cd . && C:\Users\LOYQUN~1\AppData\Local\Android\Sdk\ndk\271~1.122\TOOLCH~1\llvm\prebuilt\WINDOW~1\bin\CLANG_~1.EXE --target=aarch64-none-linux-android24 --sysroot="C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot" -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D__BIONIC_NO_PAGE_SIZE_MACRO -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_TARGET_VERSION=81 -fno-limit-debug-info  -Wl,-z,max-page-size=16384 -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments -shared -Wl,-soname,libexpo-modules-core.so -o ..\..\..\..\build\intermediates\cxx\Debug\6a1n3x6d\obj\arm64-v8a\libexpo-modules-core.so CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/LazyObject.cpp.o CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/NativeModule.cpp.o CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/SharedObject.cpp.o CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/SharedRef.cpp.o CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/ExpoModulesHostObject.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIDeallocator.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIFunctionBody.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIInjector.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIUtils.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JSIContext.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JSReferencesCache.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JSharedObject.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaCallback.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaReferencesCache.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaScriptFunction.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaScriptModuleObject.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaScriptObject.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaScriptRuntime.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaScriptTypedArray.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaScriptValue.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/JavaScriptWeakObject.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/MethodMetadata.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/RuntimeHolder.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/WeakRuntimeHolder.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/types/AnyType.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/types/ExpectedType.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/types/FrontendConverter.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/types/FrontendConverterProvider.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/types/JNIToJSIConverter.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/decorators/JSClassesDecorator.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/decorators/JSConstantsDecorator.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/decorators/JSDecoratorsBridgingObject.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/decorators/JSFunctionsDecorator.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/decorators/JSObjectDecorator.cpp.o CMakeFiles/expo-modules-core.dir/src/main/cpp/decorators/JSPropertiesDecorator.cpp.o  "C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/24/liblog.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so"  -landroid  src/fabric/libfabric.a  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.arm64-v8a/libfbjni.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/jsi/libs/android.arm64-v8a/libjsi.so"  "C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/8bca444e06763d64457172ec6b80f8aa/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so"  -latomic -lm && cd ."
+  ld.lld: error: undefined symbol: operator new(unsigned long)
+  >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+  >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+  >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by new:271 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:271)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(expo::EventEmitter::Listeners::add(facebook::jsi::Runtime&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&, facebook::jsi::Function const&))
+  >>> referenced 316 more times
+  
+  ld.lld: error: undefined symbol: operator delete(void*)
+  >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(expo::EventEmitter::Listeners::add(facebook::jsi::Runtime&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&, facebook::jsi::Function const&))
+  >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by new:280 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/new:280)
+  >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+  >>> referenced 994 more times
+  
+  ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::__release_weak()
+  >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/LazyObject.cpp.o:(expo::LazyObject::~LazyObject())
+  >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by shared_ptr.h:184 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:184)
+  >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+  >>> referenced 762 more times
+  
+  ld.lld: error: undefined symbol: __cxa_begin_catch
+  >>> referenced by EventEmitter.cpp
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(__clang_call_terminate)
+  >>> referenced by EventEmitter.cpp:85 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp:85)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(expo::EventEmitter::Listeners::call(facebook::jsi::Runtime&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&, facebook::jsi::Object const&, facebook::jsi::Value const*, unsigned long))
+  >>> referenced by Registration-inl.h:97 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/Registration-inl.h:97)
+  >>>               FabricComponentsRegistry.cpp.o:(facebook::jni::detail::FunctionWrapper<facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::FabricComponentsRegistry, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>), facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::FabricComponentsRegistry, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>>::call(_JNIEnv*, _jobject*, facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<facebook::jni::detail::HybridData, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator> (*)(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::FabricComponentsRegistry, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>))) in archive src/fabric/libfabric.a
+  >>> referenced 184 more times
+  
+  ld.lld: error: undefined symbol: std::terminate()
+  >>> referenced by EventEmitter.cpp
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/EventEmitter.cpp.o:(__clang_call_terminate)
+  
+  ld.lld: error: undefined symbol: std::__ndk1::__shared_weak_count::~__shared_weak_count()
+  >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+  >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(expo::common::setDeallocator(facebook::jsi::Runtime&, std::__ndk1::shared_ptr<facebook::jsi::Object> const&, std::__ndk1::function<void ()>))
+  >>> referenced by shared_ptr.h:246 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:246)
+  >>>               CMakeFiles/expo-modules-core.dir/6de0ddb6135d33ed35ba505f25518ad3/eeshan/node_modules/expo-modules-core/common/cpp/ObjectDeallocator.cpp.o:(std::__ndk1::__shared_ptr_emplace<expo::common::ObjectDeallocator, std::__ndk1::allocator<expo::common::ObjectDeallocator>>::~__shared_ptr_emplace())
+  >>> referenced by shared_ptr.h:263 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:263)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/ExpoModulesHostObject.cpp.o:(expo::ExpoModulesHostObject::get(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&))
+  >>> referenced 149 more times
+  
+  ld.lld: error: undefined symbol: VTT for std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>
+  >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by istream:201 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/istream:201)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+  >>> referenced 3 more times
+  
+  ld.lld: error: undefined symbol: vtable for std::__ndk1::basic_stringbuf<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>
+  >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by sstream:325 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:325)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+  >>> referenced 3 more times
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: std::__ndk1::basic_streambuf<char, std::__ndk1::char_traits<char>>::~basic_streambuf()
+  >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by sstream:1101 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1101)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_stringstream())
+  
+  ld.lld: error: undefined symbol: std::__ndk1::basic_iostream<char, std::__ndk1::char_traits<char>>::~basic_iostream()
+  >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+  >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_stringstream())
+  
+  ld.lld: error: undefined symbol: std::__ndk1::basic_ios<char, std::__ndk1::char_traits<char>>::~basic_ios()
+  >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(expo::common::createClass(facebook::jsi::Runtime&, char const*, std::__ndk1::function<facebook::jsi::Value (facebook::jsi::Runtime&, facebook::jsi::Value const&, facebook::jsi::Value const*, unsigned long)>))
+  >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+  >>> referenced by sstream:1102 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1102)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::~basic_stringstream())
+  
+  ld.lld: error: undefined symbol: vtable for std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>
+  >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+  >>> referenced by sstream:1010 (C:/Users/Loy Qun Jie/AppData/Local/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1/sstream:1010)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/JSIUtils.cpp.o:(std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>::basic_stringstream[abi:ne180000]())
+  >>> the vtable symbol may be undefined because the class is missing its key function (see https://lld.llvm.org/missingkeyfunction)
+  
+  ld.lld: error: undefined symbol: __cxa_guard_acquire
+  >>> referenced by JNIDeallocator.cpp:10 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIDeallocator.cpp:10)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIDeallocator.cpp.o:(expo::JNIDeallocator::addReference(facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<expo::Destructible, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>))
+  >>> referenced by JNIFunctionBody.cpp:21 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIFunctionBody.cpp:21)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIFunctionBody.cpp.o:(expo::JNINoArgsFunctionBody::invoke(_jobject*))
+  >>> referenced by CoreClasses-inl.h:147 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:147)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+  >>> referenced 165 more times
+  
+  ld.lld: error: undefined symbol: __cxa_guard_release
+  >>> referenced by JNIFunctionBody.cpp:21 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIFunctionBody.cpp:21)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIFunctionBody.cpp.o:(expo::JNINoArgsFunctionBody::invoke(_jobject*))
+  >>> referenced by JNIDeallocator.cpp:10 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIDeallocator.cpp:10)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIDeallocator.cpp.o:(expo::JNIDeallocator::addReference(facebook::jni::basic_strong_ref<facebook::jni::detail::JTypeFor<expo::Destructible, facebook::jni::JObject, void>::_javaobject*, facebook::jni::LocalReferenceAllocator>))
+  >>> referenced by CoreClasses-inl.h:147 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:147)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+  >>> referenced 165 more times
+  
+  ld.lld: error: undefined symbol: __cxa_guard_abort
+  >>> referenced by CoreClasses-inl.h:148 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:148)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+  >>> referenced by CoreClasses-inl.h:147 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/CoreClasses-inl.h:147)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(facebook::jni::basic_strong_ref<expo::CodedException, facebook::jni::LocalReferenceAllocator> facebook::jni::JavaClass<expo::CodedException, facebook::jni::JThrowable, void>::newInstance<facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>>(facebook::jni::basic_strong_ref<facebook::jni::JString, facebook::jni::LocalReferenceAllocator>))
+  >>> referenced by JNIFunctionBody.cpp:21 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JNIFunctionBody.cpp:21)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JNIFunctionBody.cpp.o:(expo::JNINoArgsFunctionBody::invoke(_jobject*))
+  >>> referenced 151 more times
+  
+  ld.lld: error: undefined symbol: __cxa_allocate_exception
+  >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JSIContext.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::basic_strong_ref<facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t, facebook::jni::GlobalReferenceAllocator>>::type facebook::jni::make_global<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  >>> referenced by ExpoModulesHostObject.cpp:69 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/ExpoModulesHostObject.cpp:69)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/ExpoModulesHostObject.cpp.o:(expo::ExpoModulesHostObject::set(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&, facebook::jsi::Value const&))
+  >>> referenced 64 more times
+  
+  ld.lld: error: undefined symbol: std::runtime_error::runtime_error(char const*)
+  >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+  >>> referenced by Exceptions.cpp:111 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/Exceptions.cpp:111)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(expo::throwPendingJniExceptionAsCppException())
+  >>> referenced by JSIContext.cpp:149 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/JSIContext.cpp:149)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JSIContext.cpp.o:(expo::JSIContext::callGetJavaScriptModuleObjectMethod(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&) const)
+  >>> referenced 24 more times
+  
+  ld.lld: error: undefined symbol: typeinfo for std::runtime_error
+  >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+  >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+  >>> referenced by Exceptions.cpp:111 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/Exceptions.cpp:111)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(expo::throwPendingJniExceptionAsCppException())
+  >>> referenced 52 more times
+  
+  ld.lld: error: undefined symbol: std::runtime_error::~runtime_error()
+  >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+  >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+  >>> referenced by Exceptions.cpp:111 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/Exceptions.cpp:111)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/Exceptions.cpp.o:(expo::throwPendingJniExceptionAsCppException())
+  >>> referenced 51 more times
+  
+  ld.lld: error: undefined symbol: __cxa_throw
+  >>> referenced by TypedArray.cpp:50 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp:50)
+  >>>               CMakeFiles/expo-modules-core.dir/C_/Users/Loy_Qun_Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/common/cpp/TypedArray.cpp.o:(expo::TypedArray::getBuffer(facebook::jsi::Runtime&) const)
+  >>> referenced by ExpoModulesHostObject.cpp:69 (C:/Users/Loy Qun Jie/Desktop/Code/eeshan/node_modules/expo-modules-core/android/src/main/cpp/ExpoModulesHostObject.cpp:69)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/ExpoModulesHostObject.cpp.o:(expo::ExpoModulesHostObject::set(facebook::jsi::Runtime&, facebook::jsi::PropNameID const&, facebook::jsi::Value const&))
+  >>> referenced by References-inl.h:120 (C:/Users/Loy Qun Jie/.gradle/caches/8.14.3/transforms/e2ac816cc322e0622c8e36eeb217f096/transformed/fbjni-0.7.0/prefab/modules/fbjni/include/fbjni/detail/References-inl.h:120)
+  >>>               CMakeFiles/expo-modules-core.dir/src/main/cpp/JSIContext.cpp.o:(std::__ndk1::enable_if<IsNonWeakReference<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(), facebook::jni::basic_strong_ref<facebook::jni::reference_traits<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>::plain_jni_reference_t, facebook::jni::GlobalReferenceAllocator>>::type facebook::jni::make_global<facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*>>(facebook::jni::alias_ref<facebook::jni::detail::JTypeFor<facebook::jni::HybridClass<expo::JSIContext, facebook::jni::detail::BaseHybridClass>::JavaPart, facebook::jni::JObject, void>::_javaobject*> const&))
+  >>> referenced 64 more times
+  
+  ld.lld: error: too many errors emitted, stopping now (use --error-limit=0 to see all errors)
+  CLANG_~1: error: linker command failed with exit code 1 (use -v to see invocation)
+  ninja: build stopped: subcommand failed.
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\Loy Qun Jie\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\Users\\Loy Qun Jie\\Desktop\\Code\\eeshan\\node_modules\\expo-modules-core\\android\\.cxx\\Debug\\6a1n3x6d\\arm64-v8a" ^
+        expo-modules-core
+    from C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\expo-modules-core\android
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 13s
+181 actionable tasks: 7 executed, 2 from cache, 172 up-to-date
+Error: C:\Users\Loy Qun Jie\Desktop\Code\eeshan\android\gradlew.bat app:assembleDebug -x lint -x test --configure-on-demand --build-cache -PreactNativeDevServerPort=8081 -PreactNativeArchitectures=arm64-v8a,armeabi-v7a exited with non-zero code: 1
+Error: C:\Users\Loy Qun Jie\Desktop\Code\eeshan\android\gradlew.bat app:assembleDebug -x lint -x test --configure-on-demand --build-cache -PreactNativeDevServerPort=8081 -PreactNativeArchitectures=arm64-v8a,armeabi-v7a exited with non-zero code: 1
+    at ChildProcess.completionListener (C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\@expo\spawn-async\src\spawnAsync.ts:67:13)
+    at Object.onceWrapper (node:events:639:26)
+    at ChildProcess.emit (node:events:524:28)
+    at ChildProcess.cp.emit (C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\cross-spawn\lib\enoent.js:34:29)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:304:5)
+    ...
+    at spawnAsync (C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\@expo\spawn-async\src\spawnAsync.ts:28:21)
+    at spawnGradleAsync (C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\expo\node_modules\@expo\cli\src\start\platforms\android\gradle.ts:134:28)
+    at assembleAsync (C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\expo\node_modules\@expo\cli\src\start\platforms\android\gradle.ts:83:16)
+    at runAndroidAsync (C:\Users\Loy Qun Jie\Desktop\Code\eeshan\node_modules\expo\node_modules\@expo\cli\src\run\android\runAndroidAsync.ts:62:24)
